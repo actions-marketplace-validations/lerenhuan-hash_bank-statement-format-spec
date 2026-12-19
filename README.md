@@ -3,7 +3,9 @@
 [![Validator CI](https://github.com/lerenhuan-hash/bank-statement-format-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/lerenhuan-hash/bank-statement-format-spec/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/bank-statement-spec.svg)](https://pypi.org/project/bank-statement-spec/)
 [![npm](https://img.shields.io/npm/v/bank-statement-spec.svg)](https://www.npmjs.com/package/bank-statement-spec)
-[![Firefox Add-on](https://img.shields.io/badge/Firefox%20AMO-v1.2.0%20Live-FF7139.svg)](https://addons.mozilla.org/en-US/firefox/addon/stmtverify-bank-pdf-excel/)
+[![Google Workspace](https://img.shields.io/badge/Google%20Workspace-Live-4285F4.svg)](https://workspace.google.com/marketplace/app/stmtverify_for_google_sheets/706595974287)
+[![Firefox Add-on](https://img.shields.io/badge/Firefox%20AMO-v1.2.1%20Live-FF7139.svg)](https://addons.mozilla.org/en-US/firefox/addon/stmtverify-bank-pdf-excel/)
+[![Edge Add-on](https://img.shields.io/badge/Edge%20Add--ons-v1.2.1%20Live-0078D7.svg)](https://microsoftedge.microsoft.com/addons/detail/cmdoabhidiglpnopledmfkhlbonndhim)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 A clean, zero-dependency Python CLI validator and field-level technical specification covering the **trickiest global accounting software import formats** across 12 tax regions — plus cross-border wallet reconciliation specs (Wise, PayPal, Revolut, Payoneer, Airwallex):
@@ -23,9 +25,9 @@ A clean, zero-dependency Python CLI validator and field-level technical specific
 > - **[`.QBO` / `.OFX` Duplicate `<FITID>` Fixer](https://stmtverify.com/tools/qbo-fitid-fixer)** — Auto-repair colliding `<FITID>` tags & inject `<INTU.BID>` so QuickBooks stops skipping rows
 > - **[SWIFT MT940 (`.sta`) Viewer & Excel CSV](https://stmtverify.com/tools/mt940-to-excel)** — Parse European `.sta`/`.mt940` files, prove exact cent balance & export Excel CSV
 >
-> **Starting from raw bank, credit card, Wise, PayPal, or Revolut PDFs / scans / photos — or batch travel receipts?**
-> - **[StmtVerify (stmtverify.com)](https://stmtverify.com/)** — Zero-retention volatile-RAM bank & wallet PDF reconciler (`Opening + Credits − Debits = Closing` exact cent proof).
-> - **[ReceiptVerified (stmtverify.com/receipts/)](https://stmtverify.com/receipts/)** — Zero-retention volatile-RAM batch receipt & invoice photo scanner (`Subtotal + Tax + Tip = Total` verified Excel + 4-Up A4 printable attachment PDF).
+> **Starting from raw bank, credit card, Wise, PayPal, or Revolut PDFs / scans / photos — or batch travel receipts? (16 Native Languages, Zero Bank OAuth)**
+> - **[StmtVerify (stmtverify.com)](https://stmtverify.com/)** — **0 Bytes Uploaded** local in-browser digital bank PDF parsing (`Opening + Credits − Debits = Closing` exact cent proof), **ISO 20022 `CAMT.053`**, `50+` bank `INTU.BID` `.QBO`/`.OFX`, **local 1-second bank-to-receipt cross-reconciliation** (outputs Missing Receipt Checklist without bank OAuth), check-number gap audit, and 12-month continuity checks.
+> - **[ReceiptVerified (stmtverify.com/receipts/)](https://stmtverify.com/receipts/)** — Multi-receipt photo splitting, direct `.ZIP` & `.EML` email invoice drop, mixed tax-rate (`8% + 10%`) & Japan `T+13` / EU VAT checks, **23-currency offline historical FX by transaction date**, audit-renamed original `.ZIP` bundle + 4-Up A4 printable attachment PDF (one pass unlocks both sites).
 
 ---
 
