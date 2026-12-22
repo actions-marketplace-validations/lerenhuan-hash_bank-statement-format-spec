@@ -18,15 +18,16 @@ A clean, zero-dependency Python CLI validator and field-level technical specific
 - **Japanese Yayoi (弥生会計) / freee CSV (`.csv`)** (half-width ASCII numerals, `YYYY/MM/DD`)
 
 > **Want to validate, repair, or convert accounting files instantly without installing Python?**
-> Use our **5 100% Free Browser-Only Zero-Upload Tools** (run entirely in local JavaScript — zero server upload, zero signup, also embeddable via 1-line `<iframe>` on [`/partners`](https://stmtverify.com/partners)) plus our free native spreadsheet add-ins for **[Google Sheets](https://stmtverify.com/tools/google-sheets-bank-statement-addon)** and **[Microsoft Excel](https://stmtverify.com/tools/excel-bank-statement-addin)**:
+> Use our **6 Free Browser-Only Zero-Upload Tools** (run entirely in local JavaScript — zero server upload, zero signup, also embeddable via 1-line `<iframe>` on [`/partners`](https://stmtverify.com/partners)), **2 Free Zero-Signup Excel Templates** ([12-Month Bank Reconciliation](https://stmtverify.com/tools/bank-balance-reconciliation-excel-template) & [Expense Reimbursement](https://stmtverify.com/tools/expense-reimbursement-excel-template)), native spreadsheet add-ins for **[Google Sheets](https://stmtverify.com/tools/google-sheets-bank-statement-addon)** and **[Microsoft Excel](https://stmtverify.com/tools/excel-bank-statement-addin)**, plus official **[Edge](https://microsoftedge.microsoft.com/addons/detail/cmdoabhidiglpnopledmfkhlbonndhim)** & **[Firefox](https://addons.mozilla.org/en-US/firefox/addon/stmtverify-bank-pdf-excel/)** browser extensions:
+> - **[EU XRechnung, Peppol & ZUGFeRD E-Invoice Validator](https://stmtverify.com/tools/xrechnung-peppol-validator)** — Validate `EN 16931` UBL 2.1, UN/CEFACT CII & ZUGFeRD PDF/A-3 e-invoices (`BR-DE` Leitweg-ID & exact cent math) locally
 > - **[QuickBooks Error Code & Bank Charge Decoder](https://stmtverify.com/tools/qbo-error-code-decoder)** — Instant offline lookup for **40 QuickBooks error codes** (`OL-205`–`OLS-0001`, `Error 101`–`9999`, duplicate `<FITID>`) & cryptic bank/Intuit charge descriptors (paste entire error banners)
-> - **[Accounting File Validator](https://stmtverify.com/tools/accounting-file-validator)** — Check `.qbo`, `.ofx`, `MT940`, `DATEV`, `Xero`, `FEC` & `Yayoi` errors locally
+> - **[Accounting File Validator](https://stmtverify.com/tools/accounting-file-validator)** — Check `.qbo`, `.ofx`, `CAMT.053`, `MT940`, `DATEV`, `Xero`, `FEC` & `Yayoi` errors locally
 > - **[CSV to QuickBooks `.QBO` / `.OFX` Converter](https://stmtverify.com/tools/csv-to-qbo-converter)** — Convert any bank CSV (single Amount or Debit/Credit) with guaranteed unique `<FITID>`s
 > - **[`.QBO` / `.OFX` Duplicate `<FITID>` Fixer](https://stmtverify.com/tools/qbo-fitid-fixer)** — Auto-repair colliding `<FITID>` tags & inject `<INTU.BID>` so QuickBooks stops skipping rows
 > - **[SWIFT MT940 (`.sta`) Viewer & Excel CSV](https://stmtverify.com/tools/mt940-to-excel)** — Parse European `.sta`/`.mt940` files, prove exact cent balance & export Excel CSV
 >
 > **Starting from raw bank, credit card, Wise, PayPal, or Revolut PDFs / scans / photos — or batch travel receipts? (16 Native Languages, Zero Bank OAuth)**
-> - **[StmtVerify (stmtverify.com)](https://stmtverify.com/)** — **0 Bytes Uploaded** local in-browser digital bank PDF parsing (`Opening + Credits − Debits = Closing` exact cent proof), **ISO 20022 `CAMT.053`**, `50+` bank `INTU.BID` `.QBO`/`.OFX`, **local 1-second bank-to-receipt cross-reconciliation** (outputs Missing Receipt Checklist without bank OAuth), check-number gap audit, and 12-month continuity checks.
+> - **[StmtVerify (stmtverify.com)](https://stmtverify.com/)** — **0 Bytes Uploaded** local in-browser digital bank PDF parsing (`Opening + Credits − Debits = Closing` exact cent proof), **ISO 20022 `CAMT.053`**, `50+` bank `INTU.BID` `.QBO`/`.OFX`, **local in-browser bank-to-receipt cross-reconciliation** (outputs Missing Receipt Checklist without bank OAuth), check-number gap audit, and 12-month continuity checks.
 > - **[ReceiptVerified (stmtverify.com/receipts/)](https://stmtverify.com/receipts/)** — Multi-receipt photo splitting, direct `.ZIP` & `.EML` email invoice drop, mixed tax-rate (`8% + 10%`) & Japan `T+13` / EU VAT checks, **23-currency offline historical FX by transaction date**, audit-renamed original `.ZIP` bundle + 4-Up A4 printable attachment PDF (one pass unlocks both sites).
 
 ---
@@ -110,6 +111,7 @@ cd npm && npm test
 ## Direct Regional PDF & Cross-Border Wallet Guides
 
 ### QuickBooks `.QBO` Troubleshooting, Catch-Up & Mortgage Verification Guides
+- **[40 Most Asked Bank Statement PDF, Receipt & Accounting Import Questions (Direct 50-Word Answer Reference)](docs/40-bank-statement-accounting-import-faq.md)** · **[Official MCP Registry Manifest (`server.json`)](server.json)**
 - **[QuickBooks `.QBO` Import Errors Explained (`OL-221`, `OL-222`, `OL-301`, Missing `<INTU.BID>`, Duplicate `<FITID>`)](docs/quickbooks-qbo-import-errors.md)**
 - **[How to Import More Than 90 Days of Bank Statements into QuickBooks Online (12-Month PDF Catch-Up)](docs/quickbooks-12-month-pdf-catchup.md)**
 - **[Mortgage & Lending Bank Statement Continuity & Tamper Verification Spec (Non-QM 12-Month Cash Flow)](docs/mortgage-bank-statement-tamper-verification.md)**

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lerenhuan-hash/stmtverify",
+  "title": "StmtVerify Accounting & Bank Statement Reconciliation MCP",
+  "description": "Cent-exact bank statement & receipt reconciliation, QuickBooks QBO/Xero/DATEV/CAMT.053 formatting, EU XRechnung validator & error decoder.",
+  "repository": {
+    "url": "https://github.com/lerenhuan-hash/bank-statement-format-spec",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stmtverify.com/mcp"
+    }
+  ]
+}
