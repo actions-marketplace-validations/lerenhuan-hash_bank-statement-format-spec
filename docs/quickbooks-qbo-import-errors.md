@@ -35,7 +35,7 @@ If two same-day identical charges (or a re-exported overlapping month) reuse the
 **Local zero-upload repair**:
 - Instant 40-code QuickBooks Error & Charge Decoder (100% browser-local, zero upload): [StmtVerify QuickBooks Error Code Decoder](https://stmtverify.com/tools/qbo-error-code-decoder)
 - Browser repair tool (100% client-side JS, zero server upload): [StmtVerify .QBO Duplicate FITID & OL-221 Fixer](https://stmtverify.com/tools/qbo-fitid-fixer)
-- Full multi-format validator (`.QBO`, `.OFX`, SWIFT MT940 `.sta`, DATEV EXTF, Xero CSV, French FEC, Yayoi): [StmtVerify Accounting File Validator](https://stmtverify.com/tools/accounting-file-validator)
+- Full multi-format validator (`.QBO`, `.OFX`, SWIFT MT940 `.sta`, DATEV EXTF, Xero CSV, French Pennylane/Indy CSV, Yayoi): [StmtVerify Accounting File Validator](https://stmtverify.com/tools/accounting-file-validator)
 - Or run our zero-dependency MIT Python CLI from this repo:
 
 ```bash
@@ -61,4 +61,8 @@ Always entity-escape `&`, `<`, and `>` in `<NAME>` and `<MEMO>`, strip non-print
 ## 3. Converting Bank CSVs or PDFs into Clean `.QBO`
 
 - **Have a bank CSV?** Convert it 100% locally in your browser with deterministic FNV-1a `<FITID>`s using the free [CSV to QuickBooks `.QBO/.OFX` Converter](https://stmtverify.com/tools/csv-to-qbo-converter).
-- **Only have bank/credit card/Wise/PayPal PDFs or scans?** See [12-Month QuickBooks PDF Catch-Up Guide](./quickbooks-12-month-pdf-catchup.md) or test [StmtVerify](https://stmtverify.com/) (volatile RAM, zero signup, deterministic `Opening + Credits − Debits = Closing` `$0.00` variance check, `$9.90` 7-day non-renewing pass, 6 free sample outputs).
+- **Converting native digital bank or corporate card PDFs?**
+  - [Browser-Based MoneyThumb Alternative (No Desktop Install — Bank PDF to `.QBO` & Excel)](https://stmtverify.com/lp/moneythumb-alternative-no-desktop-install)
+  - [Brex & Ramp Corporate Card PDF to QuickBooks `.QBO` & Excel](https://stmtverify.com/lp/brex-ramp-credit-card-pdf-to-qbo)
+  - [Canadian Bank PDF (RBC, TD, Scotiabank, BMO, CIBC) to `.OFX` & Excel](https://stmtverify.com/lp/canada-bank-pdf-ofx)
+  - [12-Month QuickBooks PDF Catch-Up Guide](./quickbooks-12-month-pdf-catchup.md) or [StmtVerify](https://stmtverify.com/) (zero file storage, zero signup, deterministic `Opening + Credits − Debits = Closing` `$0.00` variance check).

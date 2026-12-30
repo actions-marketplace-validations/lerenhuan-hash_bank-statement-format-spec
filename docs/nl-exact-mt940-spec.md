@@ -1,6 +1,6 @@
 # Technische Specificatie Nederland & België: SWIFT MT940 (`.sta`) voor Exact Online, Moneybird & Yuki
 
-> **Doelgroep / Scope**: Technische veldspecificatie en lokale validator voor boekhouders, administratiekantoren en ontwikkelaars in **Nederland en België (Vlaanderen)** voor bankafschriften van **ING, Rabobank, ABN AMRO, SNS, Knab, Bunq, KBC, Belfius, Wise en PayPal** naar **Exact Online, Moneybird, SnelStart, Twinfield en Yuki**.
+> **Doelgroep / Scope**: Technische veldspecificatie en lokale validator voor boekhouders, administratiekantoren en ontwikkelaars in **Nederland en België (Vlaanderen)** voor bankafschriften van **ING, Rabobank, ABN AMRO, SNS, Knab, Bunq, KBC en Belfius** naar **Exact Online, Moneybird, SnelStart, Twinfield, Yuki en Octopus**.
 
 ---
 
@@ -31,9 +31,10 @@ npx bank-statement-spec examples/sample_swiss_mt940.sta
 
 ---
 
-## 3. Direct in de browser zonder installatie (0-byte upload & vluchtig RAM)
+## 3. Direct in de browser zonder installatie (zonder bestandsopslag)
 
 - **Gratis MT940 (`.sta`) Viewer & Excel CSV-converter (100 % lokaal in JS, 0 byte upload)** : https://stmtverify.com/tools/mt940-to-excel
-- **Gratis lokale boekhoudbestand-validator (MT940 / QBO / Xero / DATEV / FEC)** : https://stmtverify.com/tools/accounting-file-validator
-- **ING, Rabobank, ABN AMRO & KBC PDF-bankafschrift -> Exact Online MT940 & Excel (zonder abonnement, RAM-verwerking)** : https://stmtverify.com/lp/nl-mt940-exact-bank-pdf
+- **Gratis lokale boekhoudbestand-validator (MT940 / QBO / Xero / DATEV / Pennylane CSV)** : https://stmtverify.com/tools/accounting-file-validator
+- **België & Nederland (KBC, Belfius, ING & Rabobank PDF → Exact Online, Yuki & Octopus MT940 `.sta` & Excel, zonder registratie)** : https://stmtverify.com/lp/belgium-netherlands-bank-pdf-to-exact-online-yuki-octopus
+- **ING, Rabobank & ABN AMRO PDF-bankafschrift -> Exact Online MT940 & Excel (zonder abonnement, geen bestandsopslag)** : https://stmtverify.com/lp/nl-mt940-exact-bank-pdf
 - **Bonnetjes & facturen in bulk naar Excel + A4 4-op-1 PDF** : https://stmtverify.com/receipts/

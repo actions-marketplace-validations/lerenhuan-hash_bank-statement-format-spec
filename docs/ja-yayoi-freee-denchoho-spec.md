@@ -1,6 +1,6 @@
 # 日本の会計ソフト向け銀行明細・領収書データ技術仕様（弥生会計・freee・マネーフォワード・電帳法）
 
-> **対象 / Scope**: 三菱UFJ銀行（MUFG）・三井住友銀行（SMBC）・みずほ銀行・楽天銀行・住信SBIネット銀行および Wise / PayPal / 海外SaaS英語領収書PDFを、**弥生会計・freee・マネーフォワード クラウド会計**へエラーなく取り込むためのCSVフォーマット技術仕様とローカル検証手順です。
+> **対象 / Scope**: 三菱UFJ銀行（MUFG）・三井住友銀行（SMBC）・みずほ銀行・楽天銀行・住信SBIネット銀行および海外SaaS英語領収書PDFを、**弥生会計・freee・マネーフォワード クラウド会計**へエラーなく取り込むためのCSVフォーマット技術仕様とローカル検証手順です。
 
 ---
 
@@ -38,8 +38,9 @@ npx bank-statement-spec examples/sample_jp_yayoi.csv
 
 ---
 
-## 3. インストール不要のブラウザ検証・PDF一括変換ツール（揮発RAM処理・登録不要）
+## 3. インストール不要のブラウザ検証・PDF一括変換ツール（ファイル保存なし・登録不要）
 
-- **無料ブラウザ内CSV/MT940/QBOバリデーター（0バイト送信・ローカルJS完結）**：https://stmtverify.com/tools/accounting-file-validator
-- **銀行・クレカ・Wise・PayPal PDF明細 -> 弥生会計・freee CSV/Excel（1円検算証明付き）**：https://stmtverify.com/lp/yayoi-bank-pdf-csv
+- **無料ブラウザ内CSV/MT940/QBOバリデーター（サーバー送信なし・ブラウザ内完結）**：https://stmtverify.com/tools/accounting-file-validator
+- **三菱UFJ銀行（MUFG）デジタル明細PDF -> 弥生会計・freee CSV/Excel（1円単位の残高検算証明付き）**：https://stmtverify.com/lp/mufg-pdf-to-yayoi-csv
+- **主要銀行・法人カードPDF明細 -> 弥生会計・freee CSV/Excel**：https://stmtverify.com/lp/yayoi-bank-pdf-csv
 - **確定申告・インボイス対応 領収書写真＆海外SaaS PDF -> Excel索引＋A4四面台紙PDF**：https://stmtverify.com/receipts/lp/ryoshusho-photo-excel-keihi-seisan-a4
